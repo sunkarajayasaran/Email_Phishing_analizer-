@@ -1,0 +1,29 @@
+{
+  "risky_tlds": [
+    ".zip", ".mov", ".top", ".xyz", ".club", ".site", ".online", ".party",
+    ".top", ".gq", ".ml", ".tk", ".cf", ".ga", ".work", ".wang", ".trade",
+    ".news", ".wiki", ".xyz", ".pw", ".io" 
+  ],
+  "weights": {
+    ".zip": 5,
+    ".mov": 5,
+    ".top": 3,
+    ".xyz": 3,
+    ".club": 2,
+    ".site": 2,
+    ".online": 2,
+    ".party": 2,
+    ".gq": 5,
+    ".ml": 5,
+    ".tk": 5,
+    ".cf": 5,
+    ".ga": 5,
+    ".work": 3,
+    ".wang": 2,
+    ".trade": 2,
+    ".news": 2,
+    ".wiki": 2,
+    ".pw": 3,
+    ".io": 2
+  }
+}

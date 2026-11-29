@@ -1,0 +1,11 @@
+{
+  "allowlist_domains": [
+    "google.com", "gmail.com", "microsoft.com", "outlook.com", "apple.com",
+    "amazon.com", "facebook.com", "linkedin.com", "twitter.com"
+  ],
+  "allowlist_reasons": [
+    "Legitimate bulk sender with aligned SPF/DKIM/DMARC",
+    "Known newsletter sender",
+    "Known personal contact"
+  ]
+}

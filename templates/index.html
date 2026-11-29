@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Analyser</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Email Analyser</h1>
+            <p>Analyze emails for phishing indicators</p>
+        </header>
+        
+        <section class="upload-section">
+            <h2>Upload or Paste Email</h2>
+            <div class="upload-options">
+                <div class="option">
+                    <h3>Paste Raw Email Source</h3>
+                    <textarea id="rawEmail" rows="8" cols="100" placeholder="Paste the full email source here (headers + body)..."></textarea>
+                </div>
+                <div class="option">
+                    <h3>Upload .eml File</h3>
+                    <input type="file" id="emlFile" accept=".eml">
+                    <small>Maximum file size: 1 MB</small>
+                </div>
+            </div>
+            <button id="analyzeBtn" class="btn-primary">Analyze Email</button>
+        </section>
+        
+        <section class="results-section" id="resultsSection" style="display: none;">
+            <h2>Analysis Results</h2>
+            <div class="verdict-banner">
+                <span id="verdictBadge" class="badge badge-safe">Safe</span>
+            </div>
+            <div class="score-gauge">
+                <div class="score-fill" style="width: 0%"></div>
+            </div>
+            <p><strong>Risk Score: <span id="riskScore">0</span>/100</strong></p>
+            <div class="confidence-badge" id="confidenceBadge">Low</div>
+        </section>
+    </div>
+    
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

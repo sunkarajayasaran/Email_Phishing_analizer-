@@ -1,0 +1,7 @@
+{
+  "brands": [
+    "paypal", "microsoft", "google", "amazon", "apple", "facebook", "netflix",
+    "linkedin", "whatsapp", "instagram", "bank", "chase", "wells_fargo",
+    "bank_of_america", "citibank", "tax_refund", "irs", "hmrc"
+  ]
+}

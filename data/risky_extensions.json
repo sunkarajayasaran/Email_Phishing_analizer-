@@ -1,0 +1,13 @@
+{
+  "risky_extensions": [
+    ".exe", ".scr", ".vbs", ".lnk", ".iso", ".img", ".hta", ".jar",
+    ".msi", ".cmd", ".com", ".bat", ".sh", ".pif"
+  ],
+  "macro_office": [
+    ".docm", ".dotm", ".xlm", ".xlsm", ".xlsb", ".ppam", ".ppam"
+  ],
+  "safe_extensions": [
+    ".pdf", ".jpg", ".jpeg", ".png", ".gif", ".svg", ".txt", ".doc", ".docx",
+    ".xls", ".xlsx", ".ppt", ".pptx", ".csv", ".rtf"
+  ]
+}

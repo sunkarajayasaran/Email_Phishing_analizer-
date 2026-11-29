@@ -1,0 +1,26 @@
+{
+  "hi": [
+    "आपातकाल", "urgent", "बंद", "suspend", "निलंबित", "verify", "verification",
+    "पुष्टि", "confirm", "confirmation", "login", "signin", "account",
+    "password", "password", "secure", "security", "update", "update_required",
+    "suspended", "frozen", "expired", "subpoena", "submission",
+    "invoice", "payment", "payment_required", "overdue", "outstanding",
+    "gift_card", "giftcard", "bitcoin", "crypto", "penalty", "fine",
+    "reminder", "remind", "deadline", "notice", "warning", "alert",
+    "important", "action_required", "expired", "login_attempt",
+    "failed", "unauthorized", "suspicious", "compromised", "breach",
+    "hack", "breached", "reset", "reset_password", "change_password",
+    "mfa", "2fa", "dear_customer", "dear_user", "dear member",
+    "dear_valued", "congratulations", "winner", "won", "prize", "lottery",
+    "inheritance", "inherited", "estate", "beneficiary",
+    "refund", "tax_refund", "tax_return", "rebate",
+    "delivery", "shipping", "tracking", "package", "parcel",
+    "out_for_delivery", "delivery_attempt", "missed_delivery",
+    "boss", "ceo", "manager", "director", "urgent_business",
+    "wire_transfer", "transfer", "urgent_wire",
+    "subpoena", "legal", "lawsuit", "court",
+    "job_offer", "employment", "recruitment", "hr",
+    "microsoft_support", "apple_support", "google_support",
+    "paypal_support", "netflix_support", "amazon_support"
+  ]
+}
